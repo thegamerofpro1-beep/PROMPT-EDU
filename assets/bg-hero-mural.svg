@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5dcff"/>
+      <stop offset="44%" stop-color="#f3e8ff"/>
+      <stop offset="78%" stop-color="#fcebd8"/>
+      <stop offset="100%" stop-color="#f9e3c6"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="76%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#fff3c4" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#ffe1ba" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffe1ba" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lilacGlow" cx="18%" cy="76%" r="46%">
+      <stop offset="0%" stop-color="#c6b7ff" stop-opacity="0.6"/>
+      <stop offset="65%" stop-color="#ddd4ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ddd4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#fff5da" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="heroDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.2" fill="#5d44c8" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <!-- Rich sunlit sky/studio backdrop -->
+  <rect width="1600" height="680" fill="url(#sky)"/>
+  <rect width="1600" height="680" fill="url(#sunGlow)"/>
+  <rect width="1600" height="680" fill="url(#lilacGlow)"/>
+  <rect width="1600" height="680" fill="url(#heroDots)"/>
+
+  <!-- Warm diagonal sunbeams streaming across the studio -->
+  <polygon points="840,-20 1120,-20 690,700 410,700" fill="url(#beam)"/>
+  <polygon points="1180,-20 1400,-20 1010,700 810,700" fill="url(#beam)" opacity="0.72"/>
+
+  <!-- Soft distant clouds & layered classroom arches -->
+  <g opacity="0.55">
+    <path d="M520 148 C540 120, 586 116, 610 138 C632 126, 672 134, 682 158 C706 164, 712 192, 686 196 H510 C486 194, 492 154, 520 148 Z" fill="#ffffff"/>
+    <path d="M980 96 C1002 72, 1044 70, 1066 90 C1092 80, 1128 92, 1136 116 C1158 122, 1160 146, 1134 148 H968 C946 146, 954 102, 980 96 Z" fill="#fffdf7"/>
+  </g>
+
+  <!-- Left architectural arched library window & bookshelf silhouette -->
+  <g opacity="0.45">
+    <path d="M-24 680 V180 C-24 72, 54 18, 146 18 C238 18, 304 72, 304 180 V680 Z" fill="#dcd3ff" stroke="#7d6ad6" stroke-width="2.5"/>
+    <path d="M8 680 V184 C8 98, 68 50, 146 50 C224 50, 272 98, 272 184 V680 Z" fill="#f7f2ff" fill-opacity="0.72" stroke="#8f7ee0" stroke-width="2"/>
+    <line x1="140" y1="50" x2="140" y2="680" stroke="#9b8ce6" stroke-width="2"/>
+    <line x1="8" y1="260" x2="272" y2="260" stroke="#9b8ce6" stroke-width="2"/>
+    <line x1="8" y1="450" x2="272" y2="450" stroke="#9b8ce6" stroke-width="2"/>
+  </g>
+
+  <!-- Right architectural arched window + bookshelves -->
+  <g opacity="0.52">
+    <path d="M1280 680 V160 C1280 58, 1356 8, 1448 8 C1540 8, 1618 58, 1618 160 V680 Z" fill="#ffe6c2" stroke="#d89658" stroke-width="2.5"/>
+    <path d="M1312 680 V166 C1312 84, 1372 40, 1448 40 C1524 40, 1584 84, 1584 166 V680 Z" fill="#fff6e6" fill-opacity="0.78" stroke="#e2aa72" stroke-width="2"/>
+    <line x1="1448" y1="40" x2="1448" y2="680" stroke="#e2aa72" stroke-width="2"/>
+    <line x1="1312" y1="245" x2="1584" y2="245" stroke="#e2aa72" stroke-width="2"/>
+    <line x1="1312" y1="430" x2="1584" y2="430" stroke="#e2aa72" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle grounded pastel studio hills / desk horizon -->
+  <path d="M0 572 C280 518, 570 612, 910 564 C1210 520, 1430 578, 1600 538 L1600 680 L0 680 Z" fill="#dcd2fb" fill-opacity="0.46"/>
+  <path d="M0 618 C360 584, 720 644, 1100 604 C1330 580, 1490 616, 1600 598 L1600 680 L0 680 Z" fill="#f7dec0" fill-opacity="0.42"/>
+
+  <!-- Botanical tropical leaves framing bottom-left corner -->
+  <g stroke="#1f6f58" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-20 670 C36 606, 94 558, 166 532" fill="none" stroke-width="2.8"/>
+    <path d="M16 638 C4 584, 24 544, 62 544 C64 586, 46 620, 16 638 Z" fill="#78d4b4" fill-opacity="0.72"/>
+    <path d="M58 600 C54 552, 82 518, 118 524 C112 562, 90 588, 58 600 Z" fill="#9ae4c9" fill-opacity="0.78"/>
+    <path d="M104 568 C114 528, 144 504, 174 516 C160 548, 134 564, 104 568 Z" fill="#bcefd9" fill-opacity="0.82"/>
+    <path d="M46 622 C88 618, 128 632, 144 662 C104 668, 70 652, 46 622 Z" fill="#78d4b4" fill-opacity="0.7"/>
+    <path d="M88 588 C130 584, 166 596, 184 624 C146 630, 112 616, 88 588 Z" fill="#9ae4c9" fill-opacity="0.74"/>
+  </g>
+
+  <!-- Botanical tropical leaves framing top-right & bottom-right -->
+  <g stroke="#1f6f58" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1620 650 C1554 590, 1492 560, 1418 548" fill="none" stroke-width="2.8"/>
+    <path d="M1566 610 C1556 558, 1518 528, 1482 542 C1496 578, 1528 602, 1566 610 Z" fill="#78d4b4" fill-opacity="0.72"/>
+    <path d="M1516 584 C1502 536, 1460 514, 1428 532 C1448 564, 1482 582, 1516 584 Z" fill="#9ae4c9" fill-opacity="0.78"/>
+    <path d="M1540 622 C1498 626, 1464 646, 1456 676 C1496 676, 1528 656, 1540 622 Z" fill="#78d4b4" fill-opacity="0.68"/>
+  </g>
+
+  <!-- Whimsical paper airplane arc & floating editorial sparkles -->
+  <path d="M604 114 C672 72, 742 128, 796 86 C836 54, 882 68, 926 48" fill="none" stroke="#5c44cf" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round" opacity="0.58"/>
+  <g transform="translate(926 30) rotate(-14)" opacity="0.76">
+    <path d="M0 16 L40 0 L26 28 L17 19 Z" fill="#ffffff" stroke="#28204e" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M40 0 L17 19 L15 29 L22 22" fill="#8de0c0" stroke="#28204e" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <g fill="#f6c144" stroke="#b97b14" stroke-width="1.4">
+    <path d="M356 84 L362 98 L376 104 L362 110 L356 124 L350 110 L336 104 L350 98 Z" opacity="0.82"/>
+    <path d="M744 548 L749 560 L761 565 L749 570 L744 582 L739 570 L727 565 L739 560 Z" opacity="0.76"/>
+    <path d="M1248 118 L1254 132 L1268 138 L1254 144 L1248 158 L1242 144 L1228 138 L1242 132 Z" opacity="0.85"/>
+    <circle cx="408" cy="134" r="4" fill="#7c63e6" stroke="none" opacity="0.55"/>
+    <circle cx="1210" cy="164" r="4.5" fill="#ff966b" stroke="none" opacity="0.65"/>
+    <circle cx="792" cy="524" r="4" fill="#32b890" stroke="none" opacity="0.6"/>
+  </g>
+</svg>

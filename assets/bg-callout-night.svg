@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e1747"/>
+      <stop offset="52%" stop-color="#30236e"/>
+      <stop offset="100%" stop-color="#482f96"/>
+    </linearGradient>
+    <radialGradient id="amberOrb" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#ffca69" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ffca69" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetOrb" cx="18%" cy="85%" r="42%">
+      <stop offset="0%" stop-color="#8b73ff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8b73ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#nightSky)"/>
+  <rect width="1200" height="260" fill="url(#amberOrb)"/>
+  <rect width="1200" height="260" fill="url(#violetOrb)"/>
+
+  <!-- Layered soft night waves -->
+  <path d="M0 198 C240 156, 480 236, 760 182 C940 148, 1080 186, 1200 158 L1200 260 L0 260 Z" fill="#ffffff" fill-opacity="0.06"/>
+  <path d="M620 0 C740 84, 900 44, 1050 116 C1120 150, 1165 135, 1200 122 L1200 0 Z" fill="#a894ff" fill-opacity="0.1"/>
+
+  <!-- Constellation dots & dashed paper plane trail -->
+  <path d="M510 198 C578 134, 650 162, 718 96 C754 62, 796 68, 836 52" fill="none" stroke="#c8b9ff" stroke-width="2" stroke-dasharray="6 7" stroke-linecap="round" opacity="0.5"/>
+  <g transform="translate(838 34) rotate(-14)" opacity="0.88">
+    <path d="M0 15 L38 0 L24 27 L16 18 Z" fill="#fff7e6" stroke="#1b1442" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M38 0 L16 18 L14 28 L21 21" fill="#78e0bd" stroke="#1b1442" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Glowing stars & sparkles -->
+  <g fill="#ffd866">
+    <path d="M748 164 L754 178 L768 184 L754 190 L748 204 L742 190 L728 184 L742 178 Z" opacity="0.9"/>
+    <path d="M902 180 L906 189 L915 193 L906 197 L902 206 L898 197 L889 193 L898 189 Z" opacity="0.72"/>
+    <path d="M640 42 L645 53 L656 58 L645 63 L640 74 L635 63 L624 58 L635 53 Z" opacity="0.8"/>
+    <circle cx="585" cy="96" r="2.8" opacity="0.55"/>
+    <circle cx="792" cy="118" r="2.4" opacity="0.55"/>
+    <circle cx="878" cy="128" r="3" opacity="0.45"/>
+    <circle cx="1146" cy="48" r="3.2" opacity="0.55"/>
+    <circle cx="1095" cy="216" r="2.5" opacity="0.45"/>
+    <circle cx="48" cy="42" r="2.6" opacity="0.45"/>
+  </g>
+</svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ebe4ff"/>
+      <stop offset="55%" stop-color="#f8ecff"/>
+      <stop offset="100%" stop-color="#ffe9cf"/>
+    </linearGradient>
+    <linearGradient id="deskTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe082"/>
+      <stop offset="100%" stop-color="#f7c85c"/>
+    </linearGradient>
+    <pattern id="bgDot" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#6f58d4" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Rich warm background backdrop -->
+  <rect width="640" height="480" rx="26" fill="url(#cardBg)"/>
+  <rect width="640" height="480" rx="26" fill="url(#bgDot)"/>
+
+  <!-- Soft sunlit arched window behind -->
+  <path d="M180 340 V120 C180 48, 240 16, 320 16 C400 16, 460 48, 460 120 V340 Z" fill="#fffaf0" stroke="#181b36" stroke-width="2.5" opacity="0.72"/>
+  <circle cx="385" cy="96" r="34" fill="#ffe08a" opacity="0.85"/>
+  <path d="M210 148 C226 130, 256 128, 272 142 C288 134, 314 142, 318 160 H200 C186 158, 194 148, 210 148 Z" fill="#efeaff"/>
+
+  <!-- Botanical tropical leaves framing left and right -->
+  <g stroke="#181b36" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 336 C30 278, 56 232, 96 226 C98 274, 72 316, 36 336 Z" fill="#46c49a"/>
+    <path d="M52 326 L84 252" stroke="#181b36" stroke-width="2"/>
+    <path d="M72 338 C82 292, 114 268, 144 276 C132 314, 102 334, 72 338 Z" fill="#7ce0bc"/>
+    <path d="M566 336 C546 286, 558 238, 594 226 C606 268, 596 312, 566 336 Z" fill="#46c49a"/>
+    <path d="M572 326 L584 252" stroke="#181b36" stroke-width="2"/>
+    <path d="M528 338 C518 294, 536 268, 564 274 C562 308, 548 330, 528 338 Z" fill="#7ce0bc"/>
+  </g>
+
+  <!-- Sunny yellow wooden study desk (matching study-together.webp!) -->
+  <path d="M36 334 H604 C612 334 618 340 618 348 V414 C618 424 610 432 600 432 H40 C30 432 22 424 22 414 V348 C22 340 28 334 36 334 Z" fill="url(#deskTop)" stroke="#181b36" stroke-width="3"/>
+  <line x1="24" y1="354" x2="616" y2="354" stroke="#e4a93b" stroke-width="2.5" opacity="0.65"/>
+
+  <!-- Left: Student's own open notebook with hand-written idea highlights -->
+  <g transform="translate(64 216) rotate(-4)" stroke="#181b36" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Notebook cover shadow -->
+    <rect x="-8" y="8" width="212" height="148" rx="14" fill="#32b88d"/>
+    <!-- Left page -->
+    <path d="M0 10 C32 4, 68 4, 98 14 V148 C68 138, 32 138, 0 144 Z" fill="#fffdf8"/>
+    <!-- Right page -->
+    <path d="M98 14 C128 4, 164 4, 196 10 V144 C164 138, 128 138, 98 148 Z" fill="#fffaf0"/>
+    <!-- Idea highlight bars (abstract lines, zero text) -->
+    <rect x="16" y="34" width="64" height="12" rx="6" fill="#ffdf7a" stroke="none"/>
+    <line x1="18" y1="58" x2="82" y2="58" stroke="#898ea8" stroke-width="2.6"/>
+    <line x1="18" y1="74" x2="74" y2="74" stroke="#898ea8" stroke-width="2.6"/>
+    <rect x="16" y="90" width="54" height="12" rx="6" fill="#cdeee1" stroke="none"/>
+    <line x1="18" y1="114" x2="78" y2="114" stroke="#898ea8" stroke-width="2.6"/>
+
+    <rect x="114" y="34" width="66" height="12" rx="6" fill="#e1d8ff" stroke="none"/>
+    <line x1="114" y1="58" x2="178" y2="58" stroke="#898ea8" stroke-width="2.6"/>
+    <line x1="114" y1="74" x2="168" y2="74" stroke="#898ea8" stroke-width="2.6"/>
+    <line x1="114" y1="90" x2="174" y2="90" stroke="#898ea8" stroke-width="2.6"/>
+    <!-- Bookmark ribbon -->
+    <polygon points="150,142 164,142 164,166 157,158 150,166" fill="#ff8f66"/>
+  </g>
+
+  <!-- Yellow pencil resting on notebook -->
+  <g transform="translate(154 358) rotate(-14)" stroke="#181b36" stroke-width="2.4" stroke-linejoin="round">
+    <rect x="0" y="0" width="108" height="16" rx="4" fill="#ffd449"/>
+    <polygon points="108,0 128,8 108,16" fill="#fce1c4"/>
+    <polygon points="120,5 128,8 120,11" fill="#181b36"/>
+    <rect x="-15" y="0" width="16" height="16" rx="4" fill="#f59ab4"/>
+    <rect x="-2" y="0" width="7" height="16" fill="#dce2f0"/>
+  </g>
+
+  <!-- Curved dashed flow arrow connecting Student Notes -> Structured Prompt Card -->
+  <path d="M238 198 C272 132, 342 126, 376 164" fill="none" stroke="#5237db" stroke-width="3" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <polygon points="382,171 366,166 377,154" fill="#5237db"/>
+
+  <!-- Paper airplane gliding along top -->
+  <g transform="translate(262 72) rotate(-12)" stroke="#181b36" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M0 22 L52 0 L34 38 L22 25 Z" fill="#ffffff"/>
+    <path d="M52 0 L22 25 L20 39 L29 29" fill="#52cf9f"/>
+  </g>
+
+  <!-- Right: Sleek indigo tablet displaying the 4-part structured AI Feedback Prompt -->
+  <g transform="translate(342 136) rotate(3)" stroke="#181b36" stroke-width="2.8" stroke-linejoin="round">
+    <!-- Tablet frame -->
+    <rect x="0" y="0" width="224" height="232" rx="22" fill="#3a2c85"/>
+    <!-- Screen -->
+    <rect x="12" y="14" width="200" height="204" rx="14" fill="#ffffff"/>
+    <!-- Top bar inside screen -->
+    <rect x="24" y="26" width="176" height="28" rx="9" fill="#ece6ff" stroke="#5237db" stroke-width="1.8"/>
+    <circle cx="40" cy="40" r="6" fill="#5237db" stroke="none"/>
+    <rect x="54" y="36" width="74" height="8" rx="4" fill="#5237db" stroke="none"/>
+    <rect x="150" y="34" width="38" height="12" rx="6" fill="#ffd966" stroke="none"/>
+
+    <!-- Block 1: Role & Task (Lilac) -->
+    <rect x="24" y="64" width="176" height="32" rx="10" fill="#f3efff" stroke="#c9bcfa" stroke-width="1.8"/>
+    <circle cx="42" cy="80" r="8" fill="#5237db" stroke="none"/>
+    <path d="M38 80 L41 83 L46 77" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="58" y="75" width="118" height="10" rx="5" fill="#7766d4" stroke="none" opacity="0.65"/>
+
+    <!-- Block 2: Own Notes (Mint) -->
+    <rect x="24" y="104" width="176" height="32" rx="10" fill="#e2f7ef" stroke="#9be0c6" stroke-width="1.8"/>
+    <circle cx="42" cy="120" r="8" fill="#158f6e" stroke="none"/>
+    <path d="M38 120 L41 123 L46 117" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="58" y="115" width="102" height="10" rx="5" fill="#1f9e7b" stroke="none" opacity="0.65"/>
+
+    <!-- Block 3: Focused Question (Peach) -->
+    <rect x="24" y="144" width="176" height="32" rx="10" fill="#ffefe2" stroke="#f6c4a0" stroke-width="1.8"/>
+    <circle cx="42" cy="160" r="8" fill="#d9622b" stroke="none"/>
+    <path d="M38 160 L41 163 L46 157" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="58" y="155" width="124" height="10" rx="5" fill="#e07442" stroke="none" opacity="0.65"/>
+
+    <!-- Bottom action pill (Voice kept!) -->
+    <rect x="24" y="185" width="106" height="22" rx="11" fill="#5237db" stroke="none"/>
+    <rect x="40" y="193" width="74" height="6" rx="3" fill="#ffffff" stroke="none"/>
+    <circle cx="182" cy="196" r="11" fill="#ffd966" stroke="#181b36" stroke-width="2"/>
+    <path d="M182 189 L184 194 L189 196 L184 198 L182 203 L180 198 L175 196 L180 194 Z" fill="#181b36" stroke="none"/>
+  </g>
+
+  <!-- Floating lilac chat bubble top-right (echoing study-together.webp!) -->
+  <g transform="translate(492 52) rotate(7)" stroke="#181b36" stroke-width="2.6" stroke-linejoin="round">
+    <path d="M16 0 H88 C98 0 104 6 104 16 V46 C104 56 98 62 88 62 H44 L20 78 L26 62 H16 C6 62 0 56 0 46 V16 C0 6 6 0 16 0 Z" fill="#b39bff"/>
+    <circle cx="32" cy="31" r="5.5" fill="#ffffff" stroke="none"/>
+    <circle cx="52" cy="31" r="5.5" fill="#ffffff" stroke="none"/>
+    <circle cx="72" cy="31" r="5.5" fill="#ffffff" stroke="none"/>
+  </g>
+
+  <!-- Golden four-point sparkles -->
+  <g fill="#ffd449" stroke="#181b36" stroke-width="2" stroke-linejoin="round">
+    <path d="M312 178 L319 194 L335 201 L319 208 L312 224 L305 208 L289 201 L305 194 Z"/>
+    <path d="M108 118 L113 130 L125 135 L113 140 L108 152 L103 140 L91 135 L103 130 Z"/>
+  </g>
+</svg>
